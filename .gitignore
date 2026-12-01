@@ -47,3 +47,6 @@ next-env.d.ts
 *.swo
 *~
 .codex
+
+# local credentials / service accounts (never commit)
+/config/
